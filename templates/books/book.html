@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{book.title}}</title>
+</head>
+<body>
+    <p>Name of the book: {{book.title}}</p>
+    <p>Author: {{book.author}}</p>
+    <p>Status: {% if book.available %}   Available     {% else %}    Not Available     {% endif %}</p>
+    <p><a href="/books/{{book.id}}/edit">Edit book</a></p>
+    <p><a href="/books/{{book.id}}/delete">Delete book</a></p>
+    <a href="/books"><- Back</a>
+</body>
+</html>

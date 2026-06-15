@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<head>
+    <title>Editing book</title>
+</head>
+<body>
+<form method="post" action="/books/{{ book.id }}/edit">
+    <p>
+        <label>Название:<br>
+            <input type="text" name="title"
+                   value="{{ book.title }}" required>
+        </label>
+    </p>
+
+    <p>
+        <label>Author:<br>
+            <input type="text" name="author"
+                   value="{{ book.author }}" required>
+        </label>
+    </p>
+
+    <button type="submit">Сохранить</button>
+    <a href="/books/{{ book.id }}">Отмена</a>
+</form>
+</body>

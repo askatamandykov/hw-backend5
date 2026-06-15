@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deleting Book</title>
+</head>
+<body>
+<h1>⚠️ Удалить книгу?</h1>
+
+    <p>Вы собираетесь удалить:</p>
+    <blockquote style="background:#fee; padding:1em; border-left:3px solid red;">
+        <strong>{{ book.title }}</strong><br>
+    </blockquote>
+
+    <p>Это действие нельзя отменить.</p>
+
+    <form method="post" action="/books/{{ book.id }}/delete" style="display: inline;">
+        <button type="submit" style="background: #d33; color: white; padding: 0.5em 1em;">
+            Да, удалить
+        </button>
+    </form>
+
+    <a href="/books/{{ book.id }}" style="margin-left: 1em;">
+        Отмена
+    </a>
+</body>
+</html>
